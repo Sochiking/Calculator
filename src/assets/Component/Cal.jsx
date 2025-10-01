@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import "./cal.css";
+import "../Component/cal.css";
 
 export default function Calculator() {
   const [input, setInput] = useState("0");
